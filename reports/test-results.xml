@@ -1,0 +1,5 @@
+<testsuite name="Mocha Tests" tests="3" failures="0" errors="0" skipped="0" timestamp="Sun, 21 Jun 2026 14:15:29 GMT" time="0.005">
+<testcase classname="ServicoDePagamento" name="deve realizar pagamento e classificar como &#x22;cara&#x22; se valor &#x3E; 100" file="C:\Users\welli\OneDrive\&#xC1;rea de Trabalho\Projetos\Trab-PGTS\test\ServicoDePagamento.test.js" time="0.001"/>
+<testcase classname="ServicoDePagamento" name="deve realizar pagamento e classificar como &#x22;padr&#xE3;o&#x22; se valor &#x3C;= 100" file="C:\Users\welli\OneDrive\&#xC1;rea de Trabalho\Projetos\Trab-PGTS\test\ServicoDePagamento.test.js" time="0"/>
+<testcase classname="ServicoDePagamento" name="deve retornar null se n&#xE3;o houver pagamentos" file="C:\Users\welli\OneDrive\&#xC1;rea de Trabalho\Projetos\Trab-PGTS\test\ServicoDePagamento.test.js" time="0"/>
+</testsuite>

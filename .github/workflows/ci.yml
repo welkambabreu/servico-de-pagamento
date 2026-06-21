@@ -1,0 +1,40 @@
+name: Pipeline de Integracao Continua (CI)
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+  schedule:
+    - cron: '0 22 * * 1-5'
+
+jobs:
+  testes:
+    name: Executar testes automatizados
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Executar testes e gerar relatorio XML
+        run: npm run test:ci
+
+      - name: Publicar artefato do relatorio de testes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-de-testes
+          path: reports/test-results.xml
+          if-no-files-found: warn
+          retention-days: 30
