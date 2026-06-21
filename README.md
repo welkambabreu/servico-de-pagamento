@@ -22,7 +22,7 @@ O workflow usa o GitHub Actions com os seguintes gatilhos:
 
 - `push` nas branches `main` e `master`.
 - `workflow_dispatch` para execucao manual na aba Actions do GitHub.
-- `schedule` com cron `0 22 * * 1-5` (segunda a sexta, 22:00 UTC).
+- `schedule` com cron `0 16 * * 1-5` (segunda a sexta, 16:00 UTC, 13:00 no horario de Brasilia).
 
 Etapas executadas:
 
